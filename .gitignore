@@ -1,7 +1,7 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
-/node_modules
+node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -47,3 +47,11 @@ __pycache__/
 # large data & PyTorch model files (exceed GitHub 100MB limit)
 *.nc
 *.pt
+
+# presentation subproject packages, temp render artifacts & Office lock files
+presentation/package.json
+presentation/package-lock.json
+presentation/report.html
+presentation/chrome_err.txt
+presentation/.edge_tmp/
+~$*
